@@ -13,3 +13,5 @@ visitServer=https://api.example.com
 ```
 
 The API must accept `PUT /visits/{id}` and handle repeated uploads of the same visit without creating duplicates.
+
+Link for App Working Demo (with my self deployed short function, which may be unavailable later on) - https://youtube.com/shorts/2xA_nCrqxxM?feature=share
